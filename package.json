@@ -1,0 +1,12 @@
+{
+  "name": "azure-paas-app",
+  "version": "1.0.0",
+  "description": "Simple Azure PaaS Web App",
+  "main": "server.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
